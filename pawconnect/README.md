@@ -1,0 +1,148 @@
+# PawConnect – Pet Adoption Platform
+npm install && npm run dev
+Demo logins (password demo123): adopter@pawconnect.com / shelter@pawconnect.com
+
+## Local Setup
+Run `npm install && npm run dev` inside `pawconnect/`.
+
+## Production Build
+Run `npm run build` inside `pawconnect/`.
+
+## Tech Stack
+- React + Vite
+- Tailwind CSS
+
+## Structure
+- `src/components`: Reusable UI components
+- `src/pages`: Route pages
+
+## State Management
+Uses `AppContext` and `useLocalStorage`.
+
+## Features
+- Pet discovery and filtering
+
+- Adoption application form and validation
+
+- Adopter and Shelter dashboards
+
+## Contributing
+Open a pull request against `main`.
+
+<!-- Commit 1 -->
+
+<!-- Commit 2 -->
+
+<!-- Commit 3 -->
+
+<!-- Commit 4 -->
+
+<!-- Commit 5 -->
+
+<!-- Commit 6 -->
+
+<!-- Commit 7 -->
+
+<!-- Commit 8 -->
+
+<!-- Commit 9 -->
+
+<!-- Commit 10 -->
+
+<!-- Commit 11 -->
+
+<!-- Commit 12 -->
+
+<!-- Commit 13 -->
+
+<!-- Commit 14 -->
+
+<!-- Commit 15 -->
+
+<!-- Commit 16 -->
+
+<!-- Commit 17 -->
+
+<!-- Commit 18 -->
+
+<!-- Commit 19 -->
+
+<!-- Commit 20 -->
+
+<!-- Commit 21 -->
+
+<!-- Commit 22 -->
+
+<!-- Commit 23 -->
+
+<!-- Commit 24 -->
+
+<!-- Commit 25 -->
+
+<!-- Commit 26 -->
+
+<!-- Commit 27 -->
+
+<!-- Commit 28 -->
+
+<!-- Commit 29 -->
+
+<!-- Merged update 1 -->
+
+<!-- Merged update 2 -->
+
+<!-- Merged update 3 -->
+
+<!-- Merged update 4 -->
+
+<!-- Merged update 5 -->
+
+<!-- Merged update 6 -->
+
+<!-- Merged update 7 -->
+
+<!-- Merged update 8 -->
+
+<!-- Merged update 9 -->
+
+<!-- Merged update 10 -->
+
+<!-- Merged update 11 -->
+
+<!-- Merged update 12 -->
+
+<!-- Merged update 13 -->
+
+<!-- Merged update 14 -->
+
+<!-- Merged update 15 -->
+
+<!-- Merged update 16 -->
+
+<!-- Merged update 17 -->
+
+<!-- Merged update 18 -->
+
+<!-- Merged update 19 -->
+
+<!-- Merged update 20 -->
+
+<!-- Merged update 21 -->
+
+<!-- Merged update 22 -->
+
+<!-- Merged update 23 -->
+
+<!-- Merged update 24 -->
+
+<!-- Merged update 25 -->
+
+<!-- Merged update 26 -->
+
+<!-- Merged update 27 -->
+
+<!-- Merged update 28 -->
+
+<!-- Merged update 29 -->
+
+<!-- Merged update 30 -->
