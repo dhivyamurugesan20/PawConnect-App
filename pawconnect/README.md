@@ -251,4 +251,16 @@ Open a pull request against `main`.
 
 <!-- Frontend 21 -->
 
+<<<<<<< HEAD
 <!-- Frontend 22 -->
+=======
+<!-- Frontend 23 -->
+
+<!-- Frontend 24 -->
+
+<!-- Frontend 25 -->
+
+<!-- Frontend 26 -->
+>>>>>>> main
+
+<!-- Frontend 27 -->
